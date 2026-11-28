@@ -60,6 +60,7 @@ RUN pip install --no-cache-dir certifi setuptools==59.5.0 && \
     fvcore \
     iopath \
     pandas==1.3.5 \
+    gradcam \
     git+https://github.com/openai/CLIP.git
 
 ENV MODEL_NAME=deepfakebench
